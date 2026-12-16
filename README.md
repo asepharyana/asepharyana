@@ -138,12 +138,12 @@
 <!--AI_ACTIVITY_START-->
 
 <ul>
-    <li>Push 1 commit ke <code>asepharyana/scraper</code> (main): chore(mirror): drop dependabot config - it lives on the primary only</li>
+    <li>Push 1 commit ke <code>asepharyana/MythEclipse-Bot-Collections</code> (main): chore(mirror): drop dependabot config - it lives on the primary only</li>
+    <li>Push 1 commit ke <code>asepharyana/pr-agent-server</code> (main): chore(mirror): drop dependabot config - it lives on the primary only</li>
     <li>Push 1 commit ke <code>asepharyana/zeavis-edu</code> (main): chore(mirror): drop dependabot config - it lives on the primary only</li>
-    <li>Push 1 commit ke <code>asepharyana/hub</code> (main): chore(mirror): drop dependabot config - it lives on the primary only</li>
-    <li>Push 3 commits ke <code>asepharyana/GMW</code> (main): feat(capture): capture rich message parts and render them in the dashboard; chore(release): 1.21.0; chore(mirror): drop dependabot config - it lives on the primary only</li>
-    <li>Push 1 commit ke <code>asepharyana/asep</code> (master): chore(mirror): drop dependabot config - it lives on the primary only</li>
-    <li>Push 1 commit ke <code>asepharyana/mcpedia</code> (main): chore(mirror): drop dependabot config - it lives on the primary only</li>
+    <li>Push 3 commits ke <code>asepharyana/hub</code> (main): feat(portfolio): move ZeaVis Edu to the bottom of the project list; chore(release): 1.3.0; chore(mirror): drop dependabot config - it lives on the primary only</li>
+    <li>Push 1 commit ke <code>asepharyana/scraper</code> (main): chore(mirror): drop dependabot config - it lives on the primary only</li>
+    <li>Push 1 commit ke <code>asepharyana/TeleUploader</code> (main): chore(mirror): drop dependabot config - it lives on the primary only</li>
   </ul>
 
 <!--AI_ACTIVITY_END-->
