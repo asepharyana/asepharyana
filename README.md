@@ -8,7 +8,7 @@
 
   <p>
     TypeScript · Rust · Python ·
-    <a href="https://github.com/asepharyana/mytheclipse">Hono / oRPC</a> ·
+    Hono / oRPC ·
     Axum · PostgreSQL · Docker · Caddy
   </p>
 
@@ -35,7 +35,7 @@
     <td width="50%" valign="top">
       <h3>🤖 GMW — Discord Moderation Engine</h3>
       <p>Discord guild watcher that captures every message, judges it against a written policy with an LLM, deletes violations, and streams the whole pipeline to a live dashboard.</p>
-      <p><code>TypeScript</code> · <code>Hono</code> · <code>PostgreSQL</code></p>
+      <p><code>Rust</code> · <code>PostgreSQL</code> · <code>Reverb</code></p>
       <p><a href="https://github.com/asepharyana/GMW">Source</a> · <a href="https://gmw.asepharyana.my.id">Live demo</a></p>
     </td>
     <td width="50%" valign="top">
@@ -62,8 +62,8 @@
   <tr>
     <td width="50%" valign="top">
       <h3>📦 TeleUploader — S3-Compatible Uploads</h3>
-      <p>Telegram-backed file storage behind an S3-compatible API: SigV4 signing, range reads and multipart uploads over Hono + oRPC on PostgreSQL.</p>
-      <p><code>TypeScript</code> · <code>S3 API</code> · <code>SigV4</code></p>
+      <p>Telegram-backed file storage behind an S3-compatible API: SigV4 signing, range reads and multipart uploads on a Rust (laravel-rust) app over PostgreSQL.</p>
+      <p><code>Rust</code> · <code>S3 API</code> · <code>SigV4</code></p>
       <p><a href="https://github.com/asepharyana/TeleUploader">Source</a> · <a href="https://upload.asepharyana.my.id/docs">API docs</a></p>
     </td>
     <td width="50%" valign="top">
